@@ -67,59 +67,45 @@
             box-shadow: 0 6px 20px rgba(6, 78, 59, 0.28), inset 0 1px 0 rgba(255,255,255,0.35);
         }
 
-        /* Glossy Buttons with Gold Border */
-        .btn-gold-gloss {
+        /* Glossy Silver Buttons (All Buttons) with Gold Border */
+        .btn-gold-gloss,
+        .btn-silver-gloss,
+        .btn-danger-gloss,
+        button:not(#connBadgeBtn):not(.dock-btn):not(.nav-pill) {
             position: relative;
+        }
+        .btn-gold-gloss,
+        .btn-silver-gloss,
+        .btn-danger-gloss {
             overflow: hidden;
-            background: linear-gradient(180deg, #10b981 0%, #059669 52%, #047857 100%);
+            background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 44%, #cbd5e1 52%, #94a3b8 100%) !important;
+            color: #0f172a !important;
             border: 1.5px solid #d4af37 !important;
-            box-shadow: 0 4px 12px rgba(4, 120, 87, 0.28), inset 0 1px 1px rgba(255,255,255,0.6), inset 0 -2px 4px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(212, 175, 55, 0.25), inset 0 1.5px 1px rgba(255,255,255,0.95), inset 0 -2px 4px rgba(51,65,85,0.28);
             transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
         }
-        .btn-gold-gloss::before {
+        .btn-gold-gloss::before,
+        .btn-silver-gloss::before,
+        .btn-danger-gloss::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 46%;
-            background: linear-gradient(180deg, rgba(255,255,255,0.42) 0%, rgba(255,255,255,0.06) 100%);
+            top: 0; left: -35%; right: -35%;
+            height: 52%;
+            background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(255,255,255,0.12) 100%);
+            transform: skewY(-4deg);
             pointer-events: none;
         }
-        .btn-gold-gloss:hover {
+        .btn-gold-gloss:hover,
+        .btn-silver-gloss:hover,
+        .btn-danger-gloss:hover {
             filter: brightness(1.06);
-            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.35), inset 0 1px 1px rgba(255,255,255,0.75);
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.42), inset 0 1.5px 1.5px rgba(255,255,255,1);
             transform: translateY(-1px);
         }
-        .btn-gold-gloss:active {
+        .btn-gold-gloss:active,
+        .btn-silver-gloss:active,
+        .btn-danger-gloss:active {
             transform: scale(0.97);
-        }
-
-        .btn-silver-gloss {
-            position: relative;
-            overflow: hidden;
-            background: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 55%, #94a3b8 100%);
-            color: #0f172a;
-            border: 1.5px solid #d4af37 !important;
-            box-shadow: 0 4px 10px rgba(15, 23, 42, 0.16), inset 0 1px 1px rgba(255,255,255,0.9);
-            transition: transform 0.15s ease, filter 0.2s ease;
-        }
-        .btn-silver-gloss::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 45%;
-            background: linear-gradient(180deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.05) 100%);
-            pointer-events: none;
-        }
-        .btn-silver-gloss:hover { filter: brightness(1.05); transform: translateY(-1px); }
-        .btn-silver-gloss:active { transform: scale(0.97); }
-
-        .btn-danger-gloss {
-            position: relative;
-            overflow: hidden;
-            background: linear-gradient(180deg, #ef4444 0%, #dc2626 55%, #991b1b 100%);
-            color: #fff;
-            border: 1.5px solid #d4af37 !important;
-            box-shadow: 0 4px 12px rgba(185, 28, 28, 0.28), inset 0 1px 1px rgba(255,255,255,0.5);
         }
 
         /* Splash Loading Screen */
@@ -147,9 +133,9 @@
             transition: all 0.2s ease;
         }
         .nav-pill-active {
-            background: linear-gradient(180deg, #10b981 0%, #059669 55%, #047857 100%);
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.35), inset 0 1px 0 rgba(255,255,255,0.55);
+            background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 48%, #94a3b8 100%);
+            color: #0f172a;
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.45), inset 0 1.5px 1px rgba(255,255,255,0.95);
         }
         .nav-pill-idle {
             background: linear-gradient(180deg, rgba(255,255,255,0.85) 0%, rgba(203,213,225,0.75) 100%);
@@ -170,10 +156,10 @@
             padding-bottom: max(0.45rem, env(safe-area-inset-bottom));
         }
         .dock-item-active {
-            background: linear-gradient(180deg, #10b981 0%, #047857 100%);
-            color: #ffffff !important;
+            background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 55%, #94a3b8 100%);
+            color: #0f172a !important;
             border: 1.5px solid #f3d87a;
-            box-shadow: 0 4px 10px rgba(212,175,55,0.35), inset 0 1px 0 rgba(255,255,255,0.5);
+            box-shadow: 0 4px 12px rgba(212,175,55,0.45), inset 0 1.5px 1px rgba(255,255,255,0.95);
         }
 
         /* Connection Pulse */
@@ -1012,7 +998,23 @@
         };
         Chart.register(dataLabelPlugin);
 
-        const palette = ['#059669', '#10b981', '#d4af37', '#64748b', '#047857', '#34d399', '#94a3b8', '#065f46'];
+
+        const palette = ['#0ea5e9', '#10b981', '#f59e0b', '#8b5cf6', '#ec4899', '#06b6d4', '#f97316', '#6366f1'];
+        const barColorsA = ['#0284c7', '#0d9488', '#7c3aed', '#db2777', '#ea580c', '#059669', '#2563eb', '#d97706'];
+        const barColorsB = ['#10b981', '#3b82f6', '#a855f7', '#f43f5e', '#f59e0b', '#06b6d4', '#6366f1', '#84cc16'];
+        function makeGlossGradient(ctx, hex, horizontal = false) {
+            const g = horizontal
+                ? ctx.createLinearGradient(0, 0, 380, 0)
+                : ctx.createLinearGradient(0, 0, 0, 260);
+            g.addColorStop(0, hex + 'ee');
+            g.addColorStop(0.5, hex + 'cc');
+            g.addColorStop(1, hex + '88');
+            return g;
+        }
+        function buildColorArray(ctx, count, baseList, horizontal = false) {
+            return Array.from({ length: count }, (_, i) => makeGlossGradient(ctx, baseList[i % baseList.length], horizontal));
+        }
+
 
         // ================= SPLASH SCREEN (NATURAL %) =================
         let dataFetchDone = false;
@@ -1619,10 +1621,12 @@
             const gridColor = isDark ? 'rgba(212,175,55,0.12)' : 'rgba(6,78,59,0.1)';
 
             const storeCounts = getUniqueStoresPerType(filteredData);
+            const storeKeys = Object.keys(storeCounts);
+            const ctxStore = document.getElementById('chartStoreCount').getContext('2d');
             if (charts.storeCount) charts.storeCount.destroy();
-            charts.storeCount = new Chart(document.getElementById('chartStoreCount').getContext('2d'), {
+            charts.storeCount = new Chart(ctxStore, {
                 type: 'bar',
-                data: { labels: Object.keys(storeCounts), datasets: [{ data: Object.values(storeCounts), backgroundColor: '#059669', borderColor: '#d4af37', borderWidth: 1, borderRadius: 6 }] },
+                data: { labels: storeKeys, datasets: [{ data: Object.values(storeCounts), backgroundColor: buildColorArray(ctxStore, storeKeys.length, barColorsA, false), borderColor: '#d4af37', borderWidth: 2, borderRadius: 8 }] },
                 options: { responsive: true, maintainAspectRatio: false, layout: { padding: { top: 18, right: 12 } }, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: textColor }, grid: { color: gridColor } }, y: { ticks: { color: textColor, stepSize: 1 }, grid: { color: gridColor } } } }
             });
 
@@ -1630,16 +1634,17 @@
             if (charts.typeStore) charts.typeStore.destroy();
             charts.typeStore = new Chart(document.getElementById('chartTypeStore').getContext('2d'), {
                 type: 'doughnut',
-                data: { labels: Object.keys(typeCounts), datasets: [{ data: Object.values(typeCounts), backgroundColor: palette, borderWidth: 2, borderColor: '#d4af37' }] },
+                data: { labels: Object.keys(typeCounts), datasets: [{ data: Object.values(typeCounts), backgroundColor: palette, borderWidth: 2.5, borderColor: '#d4af37' }] },
                 options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { color: textColor, font: { size: 11 } } } } }
             });
 
             const posCounts = groupByValid(filteredData, 'Positions');
             const sortedPos = Object.entries(posCounts).sort((a, b) => b[1] - a[1]);
+            const ctxPos = document.getElementById('chartPositions').getContext('2d');
             if (charts.positions) charts.positions.destroy();
-            charts.positions = new Chart(document.getElementById('chartPositions').getContext('2d'), {
+            charts.positions = new Chart(ctxPos, {
                 type: 'bar',
-                data: { labels: sortedPos.map(d => d[0]), datasets: [{ data: sortedPos.map(d => d[1]), backgroundColor: '#10b981', borderColor: '#d4af37', borderWidth: 1, borderRadius: 6 }] },
+                data: { labels: sortedPos.map(d => d[0]), datasets: [{ data: sortedPos.map(d => d[1]), backgroundColor: buildColorArray(ctxPos, sortedPos.length, barColorsB, true), borderColor: '#d4af37', borderWidth: 2, borderRadius: 8 }] },
                 options: { responsive: true, maintainAspectRatio: false, indexAxis: 'y', layout: { padding: { right: 34 } }, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: textColor }, grid: { color: gridColor } }, y: { ticks: { color: textColor }, grid: { color: gridColor } } } }
             });
         }
@@ -2100,17 +2105,19 @@
             const topEmp = Array.from(amMap.entries()).sort((a, b) => b[1].emp - a[1].emp);
             const topStore = Array.from(amMap.entries()).sort((a, b) => b[1].stores.size - a[1].stores.size);
 
+            const ctxEmp = canvasEmp.getContext('2d');
             if (charts.dataEmpAM) charts.dataEmpAM.destroy();
-            charts.dataEmpAM = new Chart(canvasEmp.getContext('2d'), {
+            charts.dataEmpAM = new Chart(ctxEmp, {
                 type: 'bar',
-                data: { labels: topEmp.map(x => x[0]), datasets: [{ data: topEmp.map(x => x[1].emp), backgroundColor: '#059669', borderColor: '#d4af37', borderWidth: 1, borderRadius: 5 }] },
+                data: { labels: topEmp.map(x => x[0]), datasets: [{ data: topEmp.map(x => x[1].emp), backgroundColor: buildColorArray(ctxEmp, topEmp.length, barColorsA, true), borderColor: '#d4af37', borderWidth: 2, borderRadius: 6 }] },
                 options: { responsive: true, maintainAspectRatio: false, indexAxis: 'y', layout: { padding: { right: 28 } }, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: textColor } }, y: { ticks: { color: textColor, font: { size: 10 } } } } }
             });
 
+            const ctxStoreAM = canvasStore.getContext('2d');
             if (charts.dataStoreAM) charts.dataStoreAM.destroy();
-            charts.dataStoreAM = new Chart(canvasStore.getContext('2d'), {
+            charts.dataStoreAM = new Chart(ctxStoreAM, {
                 type: 'bar',
-                data: { labels: topStore.map(x => x[0]), datasets: [{ data: topStore.map(x => x[1].stores.size), backgroundColor: '#d4af37', borderColor: '#064e3b', borderWidth: 1, borderRadius: 5 }] },
+                data: { labels: topStore.map(x => x[0]), datasets: [{ data: topStore.map(x => x[1].stores.size), backgroundColor: buildColorArray(ctxStoreAM, topStore.length, barColorsB, true), borderColor: '#d4af37', borderWidth: 2, borderRadius: 6 }] },
                 options: { responsive: true, maintainAspectRatio: false, indexAxis: 'y', layout: { padding: { right: 28 } }, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: textColor } }, y: { ticks: { color: textColor, font: { size: 10 } } } } }
             });
         }
@@ -2136,9 +2143,9 @@
                     labels: hoEntries.map(x => x[0]),
                     datasets: [{
                         data: hoEntries.map(x => x[1]),
-                        backgroundColor: [...palette, '#f59e0b', '#ef4444', '#3b82f6', '#8b5cf6'],
+                        backgroundColor: [...palette, '#14b8a6', '#f43f5e', '#3b82f6', '#a855f7'],
                         borderColor: '#d4af37',
-                        borderWidth: 2
+                        borderWidth: 2.5
                     }]
                 },
                 options: {
